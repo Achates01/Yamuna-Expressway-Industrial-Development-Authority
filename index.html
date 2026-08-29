@@ -1,0 +1,559 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>RPS-10/2026 Draw Result | YEIDA</title>
+
+    <meta
+        name="description"
+        content="Check YEIDA RPS-10/2026 Residential Plot Draw Result"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="top-bar">
+            <div class="container top-content">
+
+                <div class="government">
+                    Government of Uttar Pradesh
+                </div>
+
+                <div class="contact">
+                    📞 0120-2395152 &nbsp; | &nbsp;
+                    0120-2395157
+                </div>
+
+            </div>
+        </div>
+
+        <div class="main-header">
+
+            <div class="container header-content">
+
+                <a href="#" class="logo-area">
+
+                    <img
+                        src="YEIDA.webp"
+                        alt="YEIDA Logo"
+                        class="logo"
+                    >
+
+                    <div class="logo-text">
+                        <h1>
+                            Yamuna Expressway
+                        </h1>
+
+                        <h2>
+                            Industrial Development Authority
+                        </h2>
+
+                        <span>
+                            A Government of U.P. Undertaking
+                        </span>
+                    </div>
+
+                </a>
+
+                <button
+                    class="menu-btn"
+                    id="menuBtn"
+                    aria-label="Open Menu"
+                >
+                    ☰
+                </button>
+
+                <nav class="navigation" id="navigation">
+
+                    <a href="#">Home</a>
+
+                    <a href="#">About Us</a>
+
+                    <a href="#">Property</a>
+
+                    <a href="#">Projects</a>
+
+                    <a href="#">Online Services</a>
+
+                    <a href="#">News & Media</a>
+
+                    <a href="#">Contact</a>
+
+                </nav>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= BREADCRUMB ================= -->
+
+    <section class="breadcrumb-section">
+
+        <div class="container">
+
+            <div class="breadcrumb">
+
+                <a href="#">Home</a>
+
+                <span>›</span>
+
+                <span>Residential</span>
+
+                <span>›</span>
+
+                <strong>
+                    RPS-10/2026 Draw Result
+                </strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <section class="result-section">
+
+            <div class="container">
+
+                <div class="page-title">
+
+                    <span class="title-line"></span>
+
+                    <div>
+                        <p class="eyebrow">
+                            RESIDENTIAL PLOT SCHEME
+                        </p>
+
+                        <h2>
+                            RPS-10/2026 Draw Result
+                        </h2>
+                    </div>
+
+                </div>
+
+
+                <!-- Result Card -->
+
+                <div class="result-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h3>
+                                YEIDA Residential Plot Scheme
+                            </h3>
+
+                            <p>
+                                RPS-10/2026
+                            </p>
+                        </div>
+
+                        <div class="status-badge">
+                            Draw Result
+                        </div>
+
+                    </div>
+
+
+                    <div class="draw-info">
+
+                        <div class="info-box">
+
+                            <span>
+                                Scheme
+                            </span>
+
+                            <strong>
+                                RPS-10/2026
+                            </strong>
+
+                        </div>
+
+                        <div class="info-box">
+
+                            <span>
+                                Draw Date
+                            </span>
+
+                            <strong>
+                                18 June 2026
+                            </strong>
+
+                        </div>
+
+                        <div class="info-box">
+
+                            <span>
+                                Category
+                            </span>
+
+                            <strong>
+                                Residential
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Search Form -->
+
+                    <div class="search-area">
+
+                        <div class="search-heading">
+
+                            <h3>
+                                Check Your Draw Result
+                            </h3>
+
+                            <p>
+                                Enter your application number
+                                to view your result.
+                            </p>
+
+                        </div>
+
+
+                        <form id="resultForm">
+
+                            <div class="input-group">
+
+                                <label for="applicationNumber">
+                                    Application Number
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="applicationNumber"
+                                    name="applicationNumber"
+                                    placeholder="Enter application number"
+                                    autocomplete="off"
+                                    required
+                                >
+
+                                <small>
+                                    Example:
+                                    RPS100123456
+                                </small>
+
+                            </div>
+
+
+                            <button
+                                type="submit"
+                                class="search-btn"
+                            >
+                                <span id="buttonText">
+                                    Search Result
+                                </span>
+
+                                <span
+                                    id="loader"
+                                    class="loader hidden"
+                                ></span>
+                            </button>
+
+                        </form>
+
+                    </div>
+
+
+                    <!-- Result -->
+
+                    <div
+                        id="resultContainer"
+                        class="result-container hidden"
+                    >
+
+                        <div class="result-status">
+
+                            <div
+                                class="success-icon"
+                                id="statusIcon"
+                            >
+                                ✓
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    Application Status
+                                </span>
+
+                                <h3 id="statusText">
+                                    Successful
+                                </h3>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="applicant-details">
+
+                            <div class="detail">
+
+                                <span>
+                                    Application Number
+                                </span>
+
+                                <strong id="resultApplication">
+                                    -
+                                </strong>
+
+                            </div>
+
+
+                            <div class="detail">
+
+                                <span>
+                                    Applicant Name
+                                </span>
+
+                                <strong id="resultName">
+                                    -
+                                </strong>
+
+                            </div>
+
+
+                            <div class="detail">
+
+                                <span>
+                                    Plot Size
+                                </span>
+
+                                <strong id="resultPlotSize">
+                                    -
+                                </strong>
+
+                            </div>
+
+
+                            <div class="detail">
+
+                                <span>
+                                    Sector
+                                </span>
+
+                                <strong id="resultSector">
+                                    -
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Important Notice -->
+
+                    <div class="notice">
+
+                        <div class="notice-icon">
+                            !
+                        </div>
+
+                        <div>
+
+                            <h4>
+                                Important Information
+                            </h4>
+
+                            <p>
+                                Please verify your application
+                                number before submitting the
+                                search request.
+                            </p>
+
+                            <p>
+                                The result displayed on this
+                                website is for information purposes.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Quick Links -->
+
+                <div class="quick-links">
+
+                    <h3>
+                        Important Links
+                    </h3>
+
+                    <div class="links-grid">
+
+                        <a href="#" class="quick-link">
+                            <span>📄</span>
+                            <div>
+                                <strong>
+                                    RPS-10/2026 Brochure
+                                </strong>
+
+                                <small>
+                                    View scheme details
+                                </small>
+                            </div>
+                        </a>
+
+
+                        <a href="#" class="quick-link">
+                            <span>📋</span>
+
+                            <div>
+                                <strong>
+                                    Final Applicant List
+                                </strong>
+
+                                <small>
+                                    View applicant list
+                                </small>
+                            </div>
+
+                        </a>
+
+
+                        <a href="#" class="quick-link">
+                            <span>💰</span>
+
+                            <div>
+                                <strong>
+                                    Refund Information
+                                </strong>
+
+                                <small>
+                                    Check refund details
+                                </small>
+                            </div>
+
+                        </a>
+
+
+                        <a href="#" class="quick-link">
+                            <span>☎</span>
+
+                            <div>
+                                <strong>
+                                    Contact YEIDA
+                                </strong>
+
+                                <small>
+                                    Get assistance
+                                </small>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+
+                <h3>
+                    Yamuna Expressway
+                    Industrial Development Authority
+                </h3>
+
+                <p>
+                    A Government of Uttar Pradesh Undertaking
+                    responsible for planned development along
+                    the Yamuna Expressway.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h4>
+                    Quick Links
+                </h4>
+
+                <a href="#">About Us</a>
+
+                <a href="#">Residential</a>
+
+                <a href="#">Projects</a>
+
+                <a href="#">Online Services</a>
+
+            </div>
+
+
+            <div>
+
+                <h4>
+                    Contact
+                </h4>
+
+                <p>
+                    First Floor, Commercial Complex,
+                    P-2, Sector-Omega I,
+                    Greater Noida,
+                    Uttar Pradesh - 201308
+                </p>
+
+                <p>
+                    0120-2395152
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 Yamuna Expressway Industrial Development
+            Authority. All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
